@@ -50,5 +50,6 @@
   }
 ,"60":{"v":"2.33.0","t":"New setup for first-timers: pick gym, home with dumbbells or no equipment, how many days and how long you have, and invite a buddy on WhatsApp."},"61":{"v":"2.33.1","t":"New dark mode: cleaner greys, brighter buttons, easier to read in a dim gym."},"62":{"v":"2.34.0","t":"Milestones: celebrate your 10th, 25th, 50th workout, weeks in a row, new bests and more. See them all in You › Milestones."},
   "63": {"v": "2.35.0", "t": "A cleaner MeFit: a this-week ring on Today, body pictures in the exercise list, heavier vs more-reps bests, and all your past workouts in Timeline › Activity."},
-  "64": {"v": "2.35.1", "t": "Flip back through past months: use ‹ › in Timeline › Activity and on a buddy’s calendar."}
+  "64": {"v": "2.35.1", "t": "Flip back through past months: use ‹ › in Timeline › Activity and on a buddy’s calendar."},
+  "65": {"v": "2.35.2", "t": "Small body pictures in your workout, a tidier exercise list grouped by muscle, and your month’s heavier lifts at a glance."}
 }
