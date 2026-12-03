@@ -52,5 +52,6 @@
   "63": {"v": "2.35.0", "t": "A cleaner MeFit: a this-week ring on Today, body pictures in the exercise list, heavier vs more-reps bests, and all your past workouts in Timeline › Activity."},
   "64": {"v": "2.35.1", "t": "Flip back through past months: use ‹ › in Timeline › Activity and on a buddy’s calendar."},
   "65": {"v": "2.35.2", "t": "Small body pictures in your workout, a tidier exercise list grouped by muscle, and your month’s heavier lifts at a glance."},
-  "66": {"v": "2.35.3", "t": "Every exercise now shows its own muscles: side delts for lateral raises, rear delts for face pulls, hamstrings for RDLs and more."}
+  "66": {"v": "2.35.3", "t": "Every exercise now shows its own muscles: side delts for lateral raises, rear delts for face pulls, hamstrings for RDLs and more."},
+  "67": {"v": "2.36.0", "t": "A big rest timer you can read from the bench, a Done screen that shows your bests, and a quicker setup for new users."}
 }
