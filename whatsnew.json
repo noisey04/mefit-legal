@@ -54,5 +54,6 @@
   "65": {"v": "2.35.2", "t": "Small body pictures in your workout, a tidier exercise list grouped by muscle, and your month’s heavier lifts at a glance."},
   "66": {"v": "2.35.3", "t": "Every exercise now shows its own muscles: side delts for lateral raises, rear delts for face pulls, hamstrings for RDLs and more."},
   "67": {"v": "2.36.0", "t": "A big rest timer you can read from the bench, a Done screen that shows your bests, and a quicker setup for new users."},
-  "68": {"v": "2.36.1", "t": "Rest now runs inside the Set done button, with +15 beside it. No more bar covering your screen or your phone’s buttons."}
+  "68": {"v": "2.36.1", "t": "Rest now runs inside the Set done button, with +15 beside it. No more bar covering your screen or your phone’s buttons."},
+  "69": {"v": "2.36.2", "t": "Fixes: no milestone pop-up after restoring a backup, Undo inside the finish sheet, and weekly volume now compares the same days of last week."}
 }
