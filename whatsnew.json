@@ -59,5 +59,6 @@
   "70": {"v": "2.37.0", "t": "Rest timer on your lock screen: live countdown with +15 s, Skip and Set done, plus sound and vibration when rest ends, even with the screen off."},
   "71": {"v": "2.38.0", "t": "Your year at a glance on Timeline › Activity: every training day of the last 12 months, the total weight you have lifted, your best streak and your usual training days."},
   "72": {"v": "2.39.0", "t": "Can't make it to the gym? Tap it on Today to do the same day at home with what you have, or go for a walk or rest and your gym day moves to tomorrow."},
-  "73": {"v": "2.40.0", "t": "New Pro look (Settings › Appearance › Colour › Pro): a dark, data-first design with Ready and Load dials, a live load gauge while you train, and weekly load against your own sweet spot."}
+  "73": {"v": "2.40.0", "t": "New Pro look (Settings › Appearance › Colour › Pro): a dark, data-first design with Ready and Load dials, a live load gauge while you train, and weekly load against your own sweet spot."},
+  "74": {"v": "2.40.1", "t": "Pro look: a cleaner workout screen. Your sets and the Set done button now fit on one screen, with a thin line showing how far through you are."}
 }
