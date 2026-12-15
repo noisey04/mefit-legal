@@ -58,5 +58,6 @@
   "69": {"v": "2.36.2", "t": "Fixes: no milestone pop-up after restoring a backup, Undo inside the finish sheet, and weekly volume now compares the same days of last week."},
   "70": {"v": "2.37.0", "t": "Rest timer on your lock screen: live countdown with +15 s, Skip and Set done, plus sound and vibration when rest ends, even with the screen off."},
   "71": {"v": "2.38.0", "t": "Your year at a glance on Timeline › Activity: every training day of the last 12 months, the total weight you have lifted, your best streak and your usual training days."},
-  "72": {"v": "2.39.0", "t": "Can't make it to the gym? Tap it on Today to do the same day at home with what you have, or go for a walk or rest and your gym day moves to tomorrow."}
+  "72": {"v": "2.39.0", "t": "Can't make it to the gym? Tap it on Today to do the same day at home with what you have, or go for a walk or rest and your gym day moves to tomorrow."},
+  "73": {"v": "2.40.0", "t": "New Pro look (Settings › Appearance › Colour › Pro): a dark, data-first design with Ready and Load dials, a live load gauge while you train, and weekly load against your own sweet spot."}
 }
