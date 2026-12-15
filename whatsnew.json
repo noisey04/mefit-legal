@@ -57,5 +57,6 @@
   "68": {"v": "2.36.1", "t": "Rest now runs inside the Set done button, with +15 beside it. No more bar covering your screen or your phone’s buttons."},
   "69": {"v": "2.36.2", "t": "Fixes: no milestone pop-up after restoring a backup, Undo inside the finish sheet, and weekly volume now compares the same days of last week."},
   "70": {"v": "2.37.0", "t": "Rest timer on your lock screen: live countdown with +15 s, Skip and Set done, plus sound and vibration when rest ends, even with the screen off."},
-  "71": {"v": "2.38.0", "t": "Your year at a glance on Timeline › Activity: every training day of the last 12 months, the total weight you have lifted, your best streak and your usual training days."}
+  "71": {"v": "2.38.0", "t": "Your year at a glance on Timeline › Activity: every training day of the last 12 months, the total weight you have lifted, your best streak and your usual training days."},
+  "72": {"v": "2.39.0", "t": "Can't make it to the gym? Tap it on Today to do the same day at home with what you have, or go for a walk or rest and your gym day moves to tomorrow."}
 }
