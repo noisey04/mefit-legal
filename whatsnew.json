@@ -67,5 +67,6 @@
   "78": {"v": "2.41.1", "t": "Timeline › Activity is now one calendar. Tap any day to see that day’s workout, steps and weight right below it. Use ‹ › for past months, and tap a workout to open it."},
   "79": {"v": "2.42.0", "t": "A bolder workout screen: dark while you train, a strip that fills as you finish sets, and your current set as a big colour card with last time on top. Train shows your next workout in one card, and Timeline shows the day you tap in a colour card."},
   "80": {"v": "2.42.1", "t": "Fix: big kg and reps numbers on the workout screen now always fit, even 22.5 or 102.5 kg per side on smaller phones."},
-  "81": {"v": "2.42.2", "t": "Fix: the decimal point in the big kg numbers is now clear, so 22.5 no longer looks like 225."}
+  "81": {"v": "2.42.2", "t": "Fix: the decimal point in the big kg numbers is now clear, so 22.5 no longer looks like 225."},
+  "82": {"v": "2.43.0", "t": "A new way through your workout: Set up, Lift, Rest + log. See the whole session first, the plates for each side and warm-ups in set up, a big Done while you lift, and one-tap reps while you rest, with a suggested weight for the next set."}
 }
