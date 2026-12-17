@@ -68,5 +68,6 @@
   "79": {"v": "2.42.0", "t": "A bolder workout screen: dark while you train, a strip that fills as you finish sets, and your current set as a big colour card with last time on top. Train shows your next workout in one card, and Timeline shows the day you tap in a colour card."},
   "80": {"v": "2.42.1", "t": "Fix: big kg and reps numbers on the workout screen now always fit, even 22.5 or 102.5 kg per side on smaller phones."},
   "81": {"v": "2.42.2", "t": "Fix: the decimal point in the big kg numbers is now clear, so 22.5 no longer looks like 225."},
-  "82": {"v": "2.43.0", "t": "A new way through your workout: Set up, Lift, Rest + log. See the whole session first, the plates for each side and warm-ups in set up, a big Done while you lift, and one-tap reps while you rest, with a suggested weight for the next set."}
+  "82": {"v": "2.43.0", "t": "A new way through your workout: Set up, Lift, Rest + log. See the whole session first, the plates for each side and warm-ups in set up, a big Done while you lift, and one-tap reps while you rest, with a suggested weight for the next set."},
+  "83": {"v": "2.44.0", "t": "Fewer taps per set: your rest screen shows what you did and your next set, so it's just Start set and Done. Reps have − and + like weight, and plates slide onto the bar as you add weight."}
 }
