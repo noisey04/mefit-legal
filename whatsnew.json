@@ -65,5 +65,6 @@
   "76": {"v": "2.40.3", "t": "Workout fixes: the Set done button always fits, heart rate is never cut off, Up next is always right, and weight suggestions respect the bar and your rep target."},
   "77": {"v": "2.41.0", "t": "New look: Kolo. A coloured bar on Today says what to do, tiles show this week and this month, Train shows your next workout as a big card, and Timeline has a Consistency card with one dot per day. A + in the bottom bar starts a workout fast. Old colours: You › Look & language."},
   "78": {"v": "2.41.1", "t": "Timeline › Activity is now one calendar. Tap any day to see that day’s workout, steps and weight right below it. Use ‹ › for past months, and tap a workout to open it."},
-  "79": {"v": "2.42.0", "t": "A bolder workout screen: dark while you train, a strip that fills as you finish sets, and your current set as a big colour card with last time on top. Train shows your next workout in one card, and Timeline shows the day you tap in a colour card."}
+  "79": {"v": "2.42.0", "t": "A bolder workout screen: dark while you train, a strip that fills as you finish sets, and your current set as a big colour card with last time on top. Train shows your next workout in one card, and Timeline shows the day you tap in a colour card."},
+  "80": {"v": "2.42.1", "t": "Fix: big kg and reps numbers on the workout screen now always fit, even 22.5 or 102.5 kg per side on smaller phones."}
 }
