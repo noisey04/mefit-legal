@@ -62,5 +62,6 @@
   "73": {"v": "2.40.0", "t": "New Pro look (Settings › Appearance › Colour › Pro): a dark, data-first design with Ready and Load dials, a live load gauge while you train, and weekly load against your own sweet spot."},
   "74": {"v": "2.40.1", "t": "Pro look: a cleaner workout screen. Your sets and the Set done button now fit on one screen, with a thin line showing how far through you are."},
   "75": {"v": "2.40.2", "t": "Small fixes for a smoother app: cleaner numbers, a simpler workout screen, one clear Done button when you finish, and no -100% before your first workout of the week."},
-  "76": {"v": "2.40.3", "t": "Workout fixes: the Set done button always fits, heart rate is never cut off, Up next is always right, and weight suggestions respect the bar and your rep target."}
+  "76": {"v": "2.40.3", "t": "Workout fixes: the Set done button always fits, heart rate is never cut off, Up next is always right, and weight suggestions respect the bar and your rep target."},
+  "77": {"v": "2.41.0", "t": "New look: Kolo. A coloured bar on Today says what to do, tiles show this week and this month, Train shows your next workout as a big card, and Timeline has a Consistency card with one dot per day. A + in the bottom bar starts a workout fast. Old colours: You › Look & language."}
 }
