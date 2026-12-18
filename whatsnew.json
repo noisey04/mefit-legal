@@ -159,5 +159,9 @@
  "87": {
   "v": "2.48.0",
   "t": "MeFit moves now: ticks draw as you log, the rest ring pulses near the end, a burst when you beat your heaviest, a counting summary, milestones that drop in and a + that turns into ×. Lite mode turns it all off."
+ },
+ "88": {
+  "v": "2.49.0",
+  "t": "Deload week: Train › ⋯ › Deload week gives you 7 lighter days. Pick lighter weights, fewer sets or both. MeFit suggests one when lifts stall, and you start from full weights after."
  }
 }
