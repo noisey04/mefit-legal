@@ -155,5 +155,9 @@
  "86": {
   "v": "2.47.0",
   "t": "The + button now opens Add: a quick check-in for body weight, sleep and waist, an empty workout, repeat last or a custom workout. Train has one Start, Timeline and You repeat less, and there's one look with Light, Dark or System."
+ },
+ "87": {
+  "v": "2.48.0",
+  "t": "MeFit moves now: ticks draw as you log, the rest ring pulses near the end, a burst when you beat your heaviest, a counting summary, milestones that drop in and a + that turns into ×. Lite mode turns it all off."
  }
 }
