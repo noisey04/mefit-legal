@@ -147,5 +147,9 @@
  "84": {
   "v": "2.45.0",
   "t": "Your weight picture now matches your equipment and moves when you change it: dumbbells and kettlebells swap size, stack pins slide, plates slide onto EZ bars, trap bars and leg presses, and drop onto your dip belt."
+ },
+ "85": {
+  "v": "2.46.0",
+  "t": "Back to one screen per exercise, in the new look: big kg and reps steppers with your equipment picture, warm-ups to tap, all sets in one table, and a rest ring next to Set done."
  }
 }
