@@ -151,5 +151,9 @@
  "85": {
   "v": "2.46.0",
   "t": "Back to one screen per exercise, in the new look: big kg and reps steppers with your equipment picture, warm-ups to tap, all sets in one table, and a rest ring next to Set done."
+ },
+ "86": {
+  "v": "2.47.0",
+  "t": "The + button now opens Add: a quick check-in for body weight, sleep and waist, an empty workout, repeat last or a custom workout. Train has one Start, Timeline and You repeat less, and there's one look with Light, Dark or System."
  }
 }
