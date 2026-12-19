@@ -183,5 +183,9 @@
   "93": {
     "v": "2.53.0",
     "t": "Every exercise now shows its real equipment: Smith machine, landmine, cable pulley, weight vest, plate, ankle weights and sled."
+  },
+  "94": {
+    "v": "2.54.0",
+    "t": "Home fits on one screen. Done today is one line, your streak sits by the date, and ⇄ on the Train card changes today's workout."
   }
 }
