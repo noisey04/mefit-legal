@@ -171,5 +171,9 @@
   "90": {
     "v": "2.51.0",
     "t": "Workout fits one screen. Tap the equipment chip to switch barbell, dumbbells, Smith or machine, or pick a similar exercise."
+  },
+  "91": {
+    "v": "2.52.0",
+    "t": "New glass set card: a big equipment picture moves as you change the weight. Fresh EZ bar and hex dumbbell drawings."
   }
 }
