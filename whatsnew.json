@@ -1,171 +1,175 @@
 {
- "_": "One line per MeFit version code, shown in the app's 'New version of MeFit' card (2.29.0+). Keep t under 140 characters.",
- "46": {
-  "v": "2.29.0",
-  "t": "MeFit on your watch: log sets, rest and heart rate from the wrist."
- },
- "49": {
-  "v": "2.30.0",
-  "t": "A fresh, lighter look: a This week gauge on Home, tiles for steps and buddies, and one − / + style for kg, reps and rest."
- },
- "50": {
-  "v": "2.30.1",
-  "t": "Fresh look everywhere: Plan, Routines and History in Workout, a volume chart in Progress, and a set table with a big clock while you train."
- },
- "51": {
-  "v": "2.30.2",
-  "t": "Rest now counts down right in your set table. Tap the ring for −15, +15 or skip."
- },
- "52": {
-  "v": "2.30.3",
-  "t": "A calmer look: a Today screen with a tip for your session, trend tiles, and a Timeline of your workouts, weigh-ins and steps."
- },
- "53": {
-  "v": "2.30.4",
-  "t": "A new, calmer start screen in light and dark, to match the Calm look."
- },
- "54": {
-  "v": "2.30.5",
-  "t": "Your workout fits on one screen. Sets start with what you did last time, and the steps screen line is fixed."
- },
- "55": {
-  "v": "2.30.6",
-  "t": "Bar and dumbbell totals now sit in one tidy line under the weight and reps."
- },
- "56": {
-  "v": "2.31.0",
-  "t": "See who trained each day: Progress › Buddies › Daily, with Cheer and Nudge."
- },
- "57": {
-  "v": "2.31.1",
-  "t": "Buddies' steps and workouts now stay up to date."
- },
- "58": {
-  "v": "2.32.0",
-  "t": "Buddies today on Home, a proper workout summary, Next time on each lift and one-tap weight logging."
- },
- "59": {
-  "v": "2.32.1",
-  "t": "Tidier workout header and clearer numbers."
- },
- "60": {
-  "v": "2.33.0",
-  "t": "New setup for first-timers: pick gym, home with dumbbells or no equipment, how many days and how long you have, and invite a buddy on WhatsApp."
- },
- "61": {
-  "v": "2.33.1",
-  "t": "New dark mode: cleaner greys, brighter buttons, easier to read in a dim gym."
- },
- "62": {
-  "v": "2.34.0",
-  "t": "Milestones: celebrate your 10th, 25th, 50th workout, weeks in a row, new bests and more. See them all in You › Milestones."
- },
- "63": {
-  "v": "2.35.0",
-  "t": "A cleaner MeFit: a this-week ring on Today, body pictures in the exercise list, heavier vs more-reps bests, and all your past workouts in Timeline › Activity."
- },
- "64": {
-  "v": "2.35.1",
-  "t": "Flip back through past months: use ‹ › in Timeline › Activity and on a buddy’s calendar."
- },
- "65": {
-  "v": "2.35.2",
-  "t": "Small body pictures in your workout, a tidier exercise list grouped by muscle, and your month’s heavier lifts at a glance."
- },
- "66": {
-  "v": "2.35.3",
-  "t": "Every exercise now shows its own muscles: side delts for lateral raises, rear delts for face pulls, hamstrings for RDLs and more."
- },
- "67": {
-  "v": "2.36.0",
-  "t": "A big rest timer you can read from the bench, a Done screen that shows your bests, and a quicker setup for new users."
- },
- "68": {
-  "v": "2.36.1",
-  "t": "Rest now runs inside the Set done button, with +15 beside it. No more bar covering your screen or your phone’s buttons."
- },
- "69": {
-  "v": "2.36.2",
-  "t": "Fixes: no milestone pop-up after restoring a backup, Undo inside the finish sheet, and weekly volume now compares the same days of last week."
- },
- "70": {
-  "v": "2.37.0",
-  "t": "Rest timer on your lock screen: live countdown with +15 s, Skip and Set done, plus sound and vibration when rest ends, even with the screen off."
- },
- "71": {
-  "v": "2.38.0",
-  "t": "Your year at a glance on Timeline › Activity: every training day of the last 12 months, the total weight you have lifted, your best streak and your usual training days."
- },
- "72": {
-  "v": "2.39.0",
-  "t": "Can't make it to the gym? Tap it on Today to do the same day at home with what you have, or go for a walk or rest and your gym day moves to tomorrow."
- },
- "73": {
-  "v": "2.40.0",
-  "t": "New Pro look (Settings › Appearance › Colour › Pro): a dark, data-first design with Ready and Load dials, a live load gauge while you train, and weekly load against your own sweet spot."
- },
- "74": {
-  "v": "2.40.1",
-  "t": "Pro look: a cleaner workout screen. Your sets and the Set done button now fit on one screen, with a thin line showing how far through you are."
- },
- "75": {
-  "v": "2.40.2",
-  "t": "Small fixes for a smoother app: cleaner numbers, a simpler workout screen, one clear Done button when you finish, and no -100% before your first workout of the week."
- },
- "76": {
-  "v": "2.40.3",
-  "t": "Workout fixes: the Set done button always fits, heart rate is never cut off, Up next is always right, and weight suggestions respect the bar and your rep target."
- },
- "77": {
-  "v": "2.41.0",
-  "t": "New look: Kolo. A coloured bar on Today says what to do, tiles show this week and this month, Train shows your next workout as a big card, and Timeline has a Consistency card with one dot per day. A + in the bottom bar starts a workout fast. Old colours: You › Look & language."
- },
- "78": {
-  "v": "2.41.1",
-  "t": "Timeline › Activity is now one calendar. Tap any day to see that day’s workout, steps and weight right below it. Use ‹ › for past months, and tap a workout to open it."
- },
- "79": {
-  "v": "2.42.0",
-  "t": "A bolder workout screen: dark while you train, a strip that fills as you finish sets, and your current set as a big colour card with last time on top. Train shows your next workout in one card, and Timeline shows the day you tap in a colour card."
- },
- "80": {
-  "v": "2.42.1",
-  "t": "Fix: big kg and reps numbers on the workout screen now always fit, even 22.5 or 102.5 kg per side on smaller phones."
- },
- "81": {
-  "v": "2.42.2",
-  "t": "Fix: the decimal point in the big kg numbers is now clear, so 22.5 no longer looks like 225."
- },
- "82": {
-  "v": "2.43.0",
-  "t": "A new way through your workout: Set up, Lift, Rest + log. See the whole session first, the plates for each side and warm-ups in set up, a big Done while you lift, and one-tap reps while you rest, with a suggested weight for the next set."
- },
- "83": {
-  "v": "2.44.0",
-  "t": "Fewer taps per set: your rest screen shows what you did and your next set, so it's just Start set and Done. Reps have − and + like weight, and plates slide onto the bar as you add weight."
- },
- "84": {
-  "v": "2.45.0",
-  "t": "Your weight picture now matches your equipment and moves when you change it: dumbbells and kettlebells swap size, stack pins slide, plates slide onto EZ bars, trap bars and leg presses, and drop onto your dip belt."
- },
- "85": {
-  "v": "2.46.0",
-  "t": "Back to one screen per exercise, in the new look: big kg and reps steppers with your equipment picture, warm-ups to tap, all sets in one table, and a rest ring next to Set done."
- },
- "86": {
-  "v": "2.47.0",
-  "t": "The + button now opens Add: a quick check-in for body weight, sleep and waist, an empty workout, repeat last or a custom workout. Train has one Start, Timeline and You repeat less, and there's one look with Light, Dark or System."
- },
- "87": {
-  "v": "2.48.0",
-  "t": "MeFit moves now: ticks draw as you log, the rest ring pulses near the end, a burst when you beat your heaviest, a counting summary, milestones that drop in and a + that turns into ×. Lite mode turns it all off."
- },
- "88": {
-  "v": "2.49.0",
-  "t": "Deload week: Train › ⋯ › Deload week gives you 7 lighter days. Pick lighter weights, fewer sets or both. MeFit suggests one when lifts stall, and you start from full weights after."
- },
- "89": {
-  "v": "2.50.0",
-  "t": "Fewer taps: one menu per exercise, the dumbbell count in the equipment button, a bigger rest timer, one tap to the next exercise, a big Finish button and one Change today's workout button."
- }
+  "_": "One line per MeFit version code, shown in the app's 'New version of MeFit' card (2.29.0+). Keep t under 140 characters.",
+  "46": {
+    "v": "2.29.0",
+    "t": "MeFit on your watch: log sets, rest and heart rate from the wrist."
+  },
+  "49": {
+    "v": "2.30.0",
+    "t": "A fresh, lighter look: a This week gauge on Home, tiles for steps and buddies, and one − / + style for kg, reps and rest."
+  },
+  "50": {
+    "v": "2.30.1",
+    "t": "Fresh look everywhere: Plan, Routines and History in Workout, a volume chart in Progress, and a set table with a big clock while you train."
+  },
+  "51": {
+    "v": "2.30.2",
+    "t": "Rest now counts down right in your set table. Tap the ring for −15, +15 or skip."
+  },
+  "52": {
+    "v": "2.30.3",
+    "t": "A calmer look: a Today screen with a tip for your session, trend tiles, and a Timeline of your workouts, weigh-ins and steps."
+  },
+  "53": {
+    "v": "2.30.4",
+    "t": "A new, calmer start screen in light and dark, to match the Calm look."
+  },
+  "54": {
+    "v": "2.30.5",
+    "t": "Your workout fits on one screen. Sets start with what you did last time, and the steps screen line is fixed."
+  },
+  "55": {
+    "v": "2.30.6",
+    "t": "Bar and dumbbell totals now sit in one tidy line under the weight and reps."
+  },
+  "56": {
+    "v": "2.31.0",
+    "t": "See who trained each day: Progress › Buddies › Daily, with Cheer and Nudge."
+  },
+  "57": {
+    "v": "2.31.1",
+    "t": "Buddies' steps and workouts now stay up to date."
+  },
+  "58": {
+    "v": "2.32.0",
+    "t": "Buddies today on Home, a proper workout summary, Next time on each lift and one-tap weight logging."
+  },
+  "59": {
+    "v": "2.32.1",
+    "t": "Tidier workout header and clearer numbers."
+  },
+  "60": {
+    "v": "2.33.0",
+    "t": "New setup for first-timers: pick gym, home with dumbbells or no equipment, how many days and how long you have, and invite a buddy on WhatsApp."
+  },
+  "61": {
+    "v": "2.33.1",
+    "t": "New dark mode: cleaner greys, brighter buttons, easier to read in a dim gym."
+  },
+  "62": {
+    "v": "2.34.0",
+    "t": "Milestones: celebrate your 10th, 25th, 50th workout, weeks in a row, new bests and more. See them all in You › Milestones."
+  },
+  "63": {
+    "v": "2.35.0",
+    "t": "A cleaner MeFit: a this-week ring on Today, body pictures in the exercise list, heavier vs more-reps bests, and all your past workouts in Timeline › Activity."
+  },
+  "64": {
+    "v": "2.35.1",
+    "t": "Flip back through past months: use ‹ › in Timeline › Activity and on a buddy’s calendar."
+  },
+  "65": {
+    "v": "2.35.2",
+    "t": "Small body pictures in your workout, a tidier exercise list grouped by muscle, and your month’s heavier lifts at a glance."
+  },
+  "66": {
+    "v": "2.35.3",
+    "t": "Every exercise now shows its own muscles: side delts for lateral raises, rear delts for face pulls, hamstrings for RDLs and more."
+  },
+  "67": {
+    "v": "2.36.0",
+    "t": "A big rest timer you can read from the bench, a Done screen that shows your bests, and a quicker setup for new users."
+  },
+  "68": {
+    "v": "2.36.1",
+    "t": "Rest now runs inside the Set done button, with +15 beside it. No more bar covering your screen or your phone’s buttons."
+  },
+  "69": {
+    "v": "2.36.2",
+    "t": "Fixes: no milestone pop-up after restoring a backup, Undo inside the finish sheet, and weekly volume now compares the same days of last week."
+  },
+  "70": {
+    "v": "2.37.0",
+    "t": "Rest timer on your lock screen: live countdown with +15 s, Skip and Set done, plus sound and vibration when rest ends, even with the screen off."
+  },
+  "71": {
+    "v": "2.38.0",
+    "t": "Your year at a glance on Timeline › Activity: every training day of the last 12 months, the total weight you have lifted, your best streak and your usual training days."
+  },
+  "72": {
+    "v": "2.39.0",
+    "t": "Can't make it to the gym? Tap it on Today to do the same day at home with what you have, or go for a walk or rest and your gym day moves to tomorrow."
+  },
+  "73": {
+    "v": "2.40.0",
+    "t": "New Pro look (Settings › Appearance › Colour › Pro): a dark, data-first design with Ready and Load dials, a live load gauge while you train, and weekly load against your own sweet spot."
+  },
+  "74": {
+    "v": "2.40.1",
+    "t": "Pro look: a cleaner workout screen. Your sets and the Set done button now fit on one screen, with a thin line showing how far through you are."
+  },
+  "75": {
+    "v": "2.40.2",
+    "t": "Small fixes for a smoother app: cleaner numbers, a simpler workout screen, one clear Done button when you finish, and no -100% before your first workout of the week."
+  },
+  "76": {
+    "v": "2.40.3",
+    "t": "Workout fixes: the Set done button always fits, heart rate is never cut off, Up next is always right, and weight suggestions respect the bar and your rep target."
+  },
+  "77": {
+    "v": "2.41.0",
+    "t": "New look: Kolo. A coloured bar on Today says what to do, tiles show this week and this month, Train shows your next workout as a big card, and Timeline has a Consistency card with one dot per day. A + in the bottom bar starts a workout fast. Old colours: You › Look & language."
+  },
+  "78": {
+    "v": "2.41.1",
+    "t": "Timeline › Activity is now one calendar. Tap any day to see that day’s workout, steps and weight right below it. Use ‹ › for past months, and tap a workout to open it."
+  },
+  "79": {
+    "v": "2.42.0",
+    "t": "A bolder workout screen: dark while you train, a strip that fills as you finish sets, and your current set as a big colour card with last time on top. Train shows your next workout in one card, and Timeline shows the day you tap in a colour card."
+  },
+  "80": {
+    "v": "2.42.1",
+    "t": "Fix: big kg and reps numbers on the workout screen now always fit, even 22.5 or 102.5 kg per side on smaller phones."
+  },
+  "81": {
+    "v": "2.42.2",
+    "t": "Fix: the decimal point in the big kg numbers is now clear, so 22.5 no longer looks like 225."
+  },
+  "82": {
+    "v": "2.43.0",
+    "t": "A new way through your workout: Set up, Lift, Rest + log. See the whole session first, the plates for each side and warm-ups in set up, a big Done while you lift, and one-tap reps while you rest, with a suggested weight for the next set."
+  },
+  "83": {
+    "v": "2.44.0",
+    "t": "Fewer taps per set: your rest screen shows what you did and your next set, so it's just Start set and Done. Reps have − and + like weight, and plates slide onto the bar as you add weight."
+  },
+  "84": {
+    "v": "2.45.0",
+    "t": "Your weight picture now matches your equipment and moves when you change it: dumbbells and kettlebells swap size, stack pins slide, plates slide onto EZ bars, trap bars and leg presses, and drop onto your dip belt."
+  },
+  "85": {
+    "v": "2.46.0",
+    "t": "Back to one screen per exercise, in the new look: big kg and reps steppers with your equipment picture, warm-ups to tap, all sets in one table, and a rest ring next to Set done."
+  },
+  "86": {
+    "v": "2.47.0",
+    "t": "The + button now opens Add: a quick check-in for body weight, sleep and waist, an empty workout, repeat last or a custom workout. Train has one Start, Timeline and You repeat less, and there's one look with Light, Dark or System."
+  },
+  "87": {
+    "v": "2.48.0",
+    "t": "MeFit moves now: ticks draw as you log, the rest ring pulses near the end, a burst when you beat your heaviest, a counting summary, milestones that drop in and a + that turns into ×. Lite mode turns it all off."
+  },
+  "88": {
+    "v": "2.49.0",
+    "t": "Deload week: Train › ⋯ › Deload week gives you 7 lighter days. Pick lighter weights, fewer sets or both. MeFit suggests one when lifts stall, and you start from full weights after."
+  },
+  "89": {
+    "v": "2.50.0",
+    "t": "Fewer taps: one menu per exercise, the dumbbell count in the equipment button, a bigger rest timer, one tap to the next exercise, a big Finish button and one Change today's workout button."
+  },
+  "90": {
+    "v": "2.51.0",
+    "t": "Workout fits one screen. Tap the equipment chip to switch barbell, dumbbells, Smith or machine, or pick a similar exercise."
+  }
 }
