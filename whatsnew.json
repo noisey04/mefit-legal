@@ -179,5 +179,9 @@
   "92": {
     "v": "2.52.1",
     "t": "Full-length barbell pictures, and the next exercise now opens from the top after your last set."
+  },
+  "93": {
+    "v": "2.53.0",
+    "t": "Every exercise now shows its real equipment: Smith machine, landmine, cable pulley, weight vest, plate, ankle weights and sled."
   }
 }
