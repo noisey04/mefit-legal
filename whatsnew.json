@@ -175,5 +175,9 @@
   "91": {
     "v": "2.52.0",
     "t": "New glass set card: a big equipment picture moves as you change the weight. Fresh EZ bar and hex dumbbell drawings."
+  },
+  "92": {
+    "v": "2.52.1",
+    "t": "Full-length barbell pictures, and the next exercise now opens from the top after your last set."
   }
 }
