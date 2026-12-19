@@ -163,5 +163,9 @@
  "88": {
   "v": "2.49.0",
   "t": "Deload week: Train › ⋯ › Deload week gives you 7 lighter days. Pick lighter weights, fewer sets or both. MeFit suggests one when lifts stall, and you start from full weights after."
+ },
+ "89": {
+  "v": "2.50.0",
+  "t": "Fewer taps: one menu per exercise, the dumbbell count in the equipment button, a bigger rest timer, one tap to the next exercise, a big Finish button and one Change today's workout button."
  }
 }
