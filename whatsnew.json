@@ -195,5 +195,9 @@
   "96": {
     "v": "2.55.0",
     "t": "Total weight now shows on the equipment picture for barbells, Smith and two dumbbells. The set list updates as you tap + and −."
+  },
+  "97": {
+    "v": "2.56.0",
+    "t": "New versions show on top of home: tap Update, keep training, then Restart."
   }
 }
