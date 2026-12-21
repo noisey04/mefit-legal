@@ -203,5 +203,9 @@
   "98": {
     "v": "2.57.0",
     "t": "New: Finishers after your last set — Ski Erg, sled, run, rower, bike and more, with a full-screen interval timer."
+  },
+  "99": {
+    "v": "2.58.0",
+    "t": "Every exercise now has its own How-to animation and steps, matched to the real movement."
   }
 }
