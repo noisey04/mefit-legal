@@ -199,5 +199,9 @@
   "97": {
     "v": "2.56.0",
     "t": "New versions show on top of home: tap Update, keep training, then Restart."
+  },
+  "98": {
+    "v": "2.57.0",
+    "t": "New: Finishers after your last set — Ski Erg, sled, run, rower, bike and more, with a full-screen interval timer."
   }
 }
