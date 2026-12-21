@@ -187,5 +187,9 @@
   "94": {
     "v": "2.54.0",
     "t": "Home fits on one screen. Done today is one line, your streak sits by the date, and ⇄ on the Train card changes today's workout."
+  },
+  "95": {
+    "v": "2.54.1",
+    "t": "Fixed the home date and streak hiding under the status bar."
   }
 }
