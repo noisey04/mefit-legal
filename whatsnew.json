@@ -207,5 +207,9 @@
   "99": {
     "v": "2.58.0",
     "t": "Every exercise now has its own How-to animation and steps, matched to the real movement."
+  },
+  "100": {
+    "v": "2.58.1",
+    "t": "Changing one set's weight no longer changes your other sets. Each set keeps last workout's weight."
   }
 }
